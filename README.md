@@ -66,7 +66,7 @@ API keys: Groq, Google Generative AI
 
 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/CV_Align.git
+git clone https://github.com/vharshil/CV_Align.git
 cd CV_Align
 ```
 
